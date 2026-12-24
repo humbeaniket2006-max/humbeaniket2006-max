@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="t d">
 <title id="t">Profile card for Aniket Humbe</title>
-<desc id="d">Photo of Aniket Humbe. Data Science student and builder at IIT Madras and IVB Chennai. Focus: edge AI, computer vision, LLM tooling. Working on automation and AI agents at Hexalog. Projects: EHMR AI, Ads Library MCP, Ocular-Core, Brand Knowledge Auto-Builder, Freshsales MCP, CRM Lead Service.</desc>
+<desc id="d">Photo of Aniket Humbe. Data Science student and builder at IIT Madras and IVB Chennai. Focus: MCP servers, AI agents, edge AI. Building Orgroot and open to internships. Projects: Orgroot, LeadLoop, Verified Lead Agent, Freshsales MCP, EHMR AI, Ocular-Core.</desc>
 <style>
 .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
 .k{fill:#0a7f76;font-size:12px;font-weight:700}
@@ -37,14 +37,14 @@
 <g class="t" style="animation:typ 0.48s steps(22) 2.17s forwards"><text class="m k" x="426" y="130">&gt; Name</text><text class="m v" x="500" y="130">Aniket Humbe</text></g>
 <g class="t" style="animation:typ 0.86s steps(39) 2.54s forwards"><text class="m k" x="426" y="148">&gt; Role</text><text class="m v" x="500" y="148">Data Science student, builder</text></g>
 <g class="t" style="animation:typ 0.73s steps(33) 3.11s forwards"><text class="m k" x="426" y="166">&gt; Study</text><text class="m v" x="500" y="166">IIT Madras, IVB Chennai</text></g>
-<g class="t" style="animation:typ 1.03s steps(47) 3.61s forwards"><text class="m k" x="426" y="184">&gt; Focus</text><text class="m v" x="500" y="184">Edge AI, computer vision, LLM tooling</text></g>
-<g class="t" style="animation:typ 0.95s steps(43) 4.28s forwards"><text class="m k" x="426" y="202">&gt; Now</text><text class="m v" x="500" y="202">Hexalog: automation and AI agents</text></g>
-<g class="t" style="animation:typ 0.40s steps(10) 5.00s forwards"><text class="m k" x="414" y="228">&gt; Projects</text></g>
-<g class="t" style="animation:typ 0.71s steps(59) 5.50s forwards"><text class="m mu p" x="430" y="248">+</text><text class="m k p" x="446" y="248">EHMR AI</text><text class="m v p" x="645" y="248">Senior-care health platform</text></g>
-<g class="t" style="animation:typ 0.68s steps(57) 6.00s forwards"><text class="m mu p" x="430" y="265">+</text><text class="m k p" x="446" y="265">Ads Library MCP</text><text class="m v p" x="645" y="265">Internal ads library tool</text></g>
-<g class="t" style="animation:typ 0.65s steps(54) 6.49s forwards"><text class="m mu p" x="430" y="282">+</text><text class="m k p" x="446" y="282">Ocular-Core</text><text class="m v p" x="645" y="282">Synthetic data, no GPU</text></g>
-<g class="t" style="animation:typ 0.61s steps(51) 6.96s forwards"><text class="m mu p" x="430" y="299">+</text><text class="m k p" x="446" y="299">Brand Knowledge Auto-Builder</text><text class="m v p" x="645" y="299">D2C knowledge packs</text></g>
-<g class="t" style="animation:typ 0.61s steps(51) 7.41s forwards"><text class="m mu p" x="430" y="316">+</text><text class="m k p" x="446" y="316">Freshsales MCP</text><text class="m v p" x="645" y="316">CRM data for Claude</text></g>
-<g class="t" style="animation:typ 0.68s steps(57) 7.85s forwards"><text class="m mu p" x="430" y="333">+</text><text class="m k p" x="446" y="333">CRM Lead Service</text><text class="m v p" x="645" y="333">Web leads into Freshsales</text></g>
-<g class="f" style="animation:fade 0.2s ease-out 8.55s forwards"><text class="m pr" x="414" y="364">aniket@dev:~$</text><rect class="cur" x="524" y="354" width="8" height="13" fill="#1a7f37"/></g>
+<g class="t" style="animation:typ 0.90s steps(41) 3.61s forwards"><text class="m k" x="426" y="184">&gt; Focus</text><text class="m v" x="500" y="184">MCP servers, AI agents, edge AI</text></g>
+<g class="t" style="animation:typ 1.03s steps(47) 4.20s forwards"><text class="m k" x="426" y="202">&gt; Now</text><text class="m v" x="500" y="202">Building Orgroot, open to internships</text></g>
+<g class="t" style="animation:typ 0.40s steps(10) 4.97s forwards"><text class="m k" x="414" y="228">&gt; Projects</text></g>
+<g class="t" style="animation:typ 0.73s steps(61) 5.47s forwards"><text class="m mu p" x="430" y="248">+</text><text class="m k p" x="446" y="248">Orgroot</text><text class="m v p" x="645" y="248">Grades MCP configs out of 100</text></g>
+<g class="t" style="animation:typ 0.72s steps(60) 5.99s forwards"><text class="m mu p" x="430" y="265">+</text><text class="m k p" x="446" y="265">LeadLoop</text><text class="m v p" x="645" y="265">CRM results back to Meta Ads</text></g>
+<g class="t" style="animation:typ 0.70s steps(58) 6.50s forwards"><text class="m mu p" x="430" y="282">+</text><text class="m k p" x="446" y="282">Verified Lead Agent</text><text class="m v p" x="645" y="282">Finds and checks B2B leads</text></g>
+<g class="t" style="animation:typ 0.61s steps(51) 7.00s forwards"><text class="m mu p" x="430" y="299">+</text><text class="m k p" x="446" y="299">Freshsales MCP</text><text class="m v p" x="645" y="299">CRM data for Claude</text></g>
+<g class="t" style="animation:typ 0.70s steps(58) 7.45s forwards"><text class="m mu p" x="430" y="316">+</text><text class="m k p" x="446" y="316">EHMR AI</text><text class="m v p" x="645" y="316">Senior-care health records</text></g>
+<g class="t" style="animation:typ 0.67s steps(56) 7.95s forwards"><text class="m mu p" x="430" y="333">+</text><text class="m k p" x="446" y="333">Ocular-Core</text><text class="m v p" x="645" y="333">Synthetic images, no GPU</text></g>
+<g class="f" style="animation:fade 0.2s ease-out 8.63s forwards"><text class="m pr" x="414" y="364">aniket@dev:~$</text><rect class="cur" x="524" y="354" width="8" height="13" fill="#1a7f37"/></g>
 </svg>
