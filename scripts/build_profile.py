@@ -150,7 +150,7 @@ PHOTO = base64.b64encode(open(ROOT / 'photo.jpg', 'rb').read()).decode()
 # ---------------------------------------------------------------- card
 INFO = [('Name', 'Aniket Humbe'), ('Role', 'Data Science student, builder'), ('Study', 'IIT Madras, IVB Chennai'),
         ('Focus', 'MCP servers, AI agents, edge AI'), ('Now', 'Building Orgroot, open to internships')]
-PROJ = [('Orgroot', 'Grades MCP configs out of 100'), ('LeadLoop', 'CRM results back to Meta Ads'), ('Verified Lead Agent', 'Finds and checks B2B leads'),
+PROJ = [('Orgroot', 'Security checks for MCP'), ('LeadLoop', 'CRM results back to Meta Ads'), ('Verified Lead Agent', 'Finds and checks B2B leads'),
         ('Freshsales MCP', 'CRM data for Claude'), ('EHMR AI', 'Senior-care health records'), ('Ocular-Core', 'Synthetic images, no GPU')]
 
 def card(theme):
