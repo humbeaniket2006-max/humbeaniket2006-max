@@ -149,9 +149,9 @@ PHOTO = base64.b64encode(open(ROOT / 'photo.jpg', 'rb').read()).decode()
 
 # ---------------------------------------------------------------- card
 INFO = [('Name', 'Aniket Humbe'), ('Role', 'Data Science student, builder'), ('Study', 'IIT Madras, IVB Chennai'),
-        ('Focus', 'Edge AI, computer vision, LLM tooling'), ('Now', 'Hexalog: automation and AI agents')]
-PROJ = [('EHMR AI', 'Senior-care health platform'), ('Ads Library MCP', 'Internal ads library tool'), ('Ocular-Core', 'Synthetic data, no GPU'),
-        ('Brand Knowledge Auto-Builder', 'D2C knowledge packs'), ('Freshsales MCP', 'CRM data for Claude'), ('CRM Lead Service', 'Web leads into Freshsales')]
+        ('Focus', 'MCP servers, AI agents, edge AI'), ('Now', 'Building Orgroot, open to internships')]
+PROJ = [('Orgroot', 'Grades MCP configs out of 100'), ('LeadLoop', 'CRM results back to Meta Ads'), ('Verified Lead Agent', 'Finds and checks B2B leads'),
+        ('Freshsales MCP', 'CRM data for Claude'), ('EHMR AI', 'Senior-care health records'), ('Ocular-Core', 'Synthetic images, no GPU')]
 
 def card(theme):
     c = T[theme]; b = []
@@ -183,8 +183,8 @@ def card(theme):
         g, d = typed(inner, n, t, 0.012); b.append(g); t += d * 0.6 + 0.08; y += 17
     t += 0.2
     b.append(faded(f'<text class="m pr" x="414" y="364">aniket@dev:~$</text><rect class="cur" x="524" y="354" width="8" height="13" fill="{c["pr"]}"/>', t, 0.2))
-    desc = ('Photo of Aniket Humbe. Data Science student and builder at IIT Madras and IVB Chennai. Focus: edge AI, computer vision, LLM tooling. '
-            'Working on automation and AI agents at Hexalog. Projects: ' + ', '.join(p for p, _ in PROJ) + '.')
+    desc = ('Photo of Aniket Humbe. Data Science student and builder at IIT Madras and IVB Chennai. Focus: MCP servers, AI agents, edge AI. '
+            'Building Orgroot and open to internships. Projects: ' + ', '.join(p for p, _ in PROJ) + '.')
     return wrap(900, 430, 'Profile card for Aniket Humbe', desc, c, '\n'.join(b), '<clipPath id="pclip"><rect x="40" y="76" width="330" height="300" rx="8"/></clipPath>'), t
 
 # ---------------------------------------------------------------- contributions
